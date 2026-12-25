@@ -21,7 +21,7 @@ section { scroll-margin-top: 70px; }
   color: #fff;
   background:
     linear-gradient(135deg, rgba(17, 94, 89, .82), rgba(13, 148, 136, .62)),
-    url('../images/sampah.jpg');
+    url('sampah.jpg');
   background-color: var(--toska-tua);  
   background-size: cover;
   background-position: center;
